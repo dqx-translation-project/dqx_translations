@@ -51,13 +51,13 @@
     "<if_woman><center>姉ちゃん　姉ちゃん……。<else><center>兄ちゃん　兄ちゃん……。<endif>": "<if_woman>Sis... Hey, sis...<else>Bro... Hey, bro...<endif>"
   },
   "91658": {
-    "「こんなとこで昼寝なんて　のんきだなぁ。\n　……しかも　まだ寝ぼけてるでしょ？": "Look at you being so carefree, taking a nap\nhere. You're still sleepy, aren't you?"
+    "「こんなとこで昼寝なんて　のんきだなぁ。\n　……しかも　まだ寝ぼけてるでしょ？": "So carefree of you, taking a nap here...\nAnd let me guessーyou're still half asleep,\nright?"
   },
   "91659": {
-    "「じつの弟である　おいらの\n　名前や姿も　忘れちゃってたりして。": "Don't tell me you've forgotten the name and\nface of your little brother."
+    "「じつの弟である　おいらの\n　名前や姿も　忘れちゃってたりして。": "Don't tell me you've forgotten what your own\nbrother looks like. Did you forget what my\nname was, too?"
   },
   "91660": {
-    "「さあ　思いだしてみてよ……。": "Come on, try to remember..."
+    "「さあ　思いだしてみてよ……。": "Come on, I know you can remember..."
   },
   "91661": {
     "<center>よお　<pc>……。": "Hey, <pc>..."
@@ -69,22 +69,22 @@
     "<if_woman><center>お姉ちゃん　お姉ちゃん……。<else><center>お兄ちゃん　お兄ちゃん……。<endif>": "<if_woman>Sis... Hey, sis...<else>Bro... Hey, bro...<endif>"
   },
   "91701": {
-    "「<pc>さま　<pc>さま！": "<pc>... <pc>...!"
+    "「<pc>さま　<pc>さま！": "<if_woman>M-miss<else>M-mister<endif> <pc>...!"
   },
   "91702": {
-    "「あの　大丈夫でございましょうか……？ \n　ひどく　うなされておられた\n　ご様子でしたので……。": "Are you okay...? It looks like you were having\na terrible nightmare..."
+    "「あの　大丈夫でございましょうか……？ \n　ひどく　うなされておられた\n　ご様子でしたので……。": "Are you all right? You were tossing and\nturning all over... Did you have a\nnightmare?"
   },
   "91703": {
-    "「ああ　そうでした！\n　舞踏会の準備が　ととのったようでございます。": "Oh, that's right! It seems that the\npreparations for the ball have finished."
+    "「ああ　そうでした！\n　舞踏会の準備が　ととのったようでございます。": "Oh, yes! Preparations for the ball are all\nfinished now."
   },
   "91704": {
-    "「会場は　大広間となっております。\n　この部屋をでて　まっすぐ進んだところにある\n　入り口から　ご入場いただけますわ。": "It's being held in the Great Hall. You can get\nthere from the door straight across from this\nroom."
+    "「会場は　大広間となっております。\n　この部屋をでて　まっすぐ進んだところにある\n　入り口から　ご入場いただけますわ。": "It's being held in the Great Hall. Leave\nthis room and head straight to the end of\nthe hall to be let inside."
   },
   "91705": {
     "「よろしければ　ぜひ　アンルシアさまが\n　この部屋のタンスに　用意された衣装を\n　お召しになってくださいまし。": "If you'd like, you can wear one of the outfits\nthat Lady Anlucia has prepared for you in\nthat wardrobe over there."
   },
   "91706": {
-    "「アンルシアさまは　<pc>さまとの \n　舞踏会を　心待ちにしておられましたので。\n　どうぞ　楽しいひと時を……。": "Lady Anlucia has really been looking forward\nto going to the ball with you. Please have\nfun and enjoy yourselves."
+    "「アンルシアさまは　<pc>さまとの \n　舞踏会を　心待ちにしておられましたので。\n　どうぞ　楽しいひと時を……。": "She really has been looking forward\nto going to the ball together. I hope you\nboth have a wonderful time."
   },
   "91707": {
     "「おおっ　<pc>ではないか！": "Ah, <pc>! There you are!"
@@ -93,7 +93,7 @@
     "「六種族の祭典へ　よくぞ　来てくれた！\n　今宵は　大いに盛りあがろうぞ！": "Welcome to the Festival of the Six!\nLet us enjoy ourselves this fine evening!"
   },
   "91709": {
-    "「アンルシアも　そなたと舞踏会に出られる日を\n　指折り数えては　楽しみにしておったよ。": "Anlucia has been very much looking forward to\nthis day to attend the ball with you."
+    "「アンルシアも　そなたと舞踏会に出られる日を\n　指折り数えては　楽しみにしておったよ。": "Anlucia has been very much looking forward to\nthis day, you know."
   },
   "91710": {
     "「今宵の祭典には　アストルティアの\n　あまねく王を　招いておるのだ……。": "Tonight's celebration is open to all of\nthe kings of Astoltia..."
@@ -138,7 +138,7 @@
     "<if_woman><center>できれば　会いたくなかったよ……姉ちゃん。<else><center>できれば　会いたくなかったよ……兄ちゃん。<endif>": "Honestly...I was hoping that I wouldn't have\nto see you."
   },
   "91724": {
-    "「………………あと　４人。": "Now, just four more......"
+    "「………………あと　４人。": "That just leaves four more..."
   },
   "91725": {
     "「アンルシア……！？": "Anlucia!?"
@@ -147,22 +147,22 @@
     "「その方々を　放しなさい！": "Let them go!"
   },
   "91727": {
-    "「アンルシア……そんな……！": "Anlucia... no...!"
+    "「アンルシア……そんな……！": "Anlucia...! No...!"
   },
   "91728": {
-    "「おいっ　ラグアスまで　消えちまったぞ！": "Hey, Raguas is gone too!"
+    "「おいっ　ラグアスまで　消えちまったぞ！": "Hey! Raguas is gone, too!"
   },
   "91729": {
-    "「……皆の者　まずは落ちつけ。": "Everyone... calm down."
+    "「……皆の者　まずは落ちつけ。": "We all need to calm down..."
   },
   "91730": {
-    "「ふむ……。 \n　さらわれたのは　アンルシア姫と\n　ラグアス王子か……。": "Hmm... So both Princess Anlucia\nand Prince Raguas were kidnapped..."
+    "「ふむ……。 \n　さらわれたのは　アンルシア姫と\n　ラグアス王子か……。": "Hrmm... So both Princess Anlucia\nand Prince Raguas were taken..."
   },
   "91731": {
-    "「この舞踏会を襲ってくるとは　不敵な奴め。 \n　賊の狙いは　我ら王族に　ちがいあるまいな。": "How bold of them to attack this ball... they\nmust be after those of royal blood."
+    "「この舞踏会を襲ってくるとは　不敵な奴め。 \n　賊の狙いは　我ら王族に　ちがいあるまいな。": "How brazen of them to attack us during this\nceremony... The one responsible must be after\nthose of royalty."
   },
   "91732": {
-    "「アンルシア姫と　ラグアス王子……。\n　もしや……若き王族が　狙われたのか？\n　アストルティアの　未来を担う者が。": "Anlucia and Raguas... what if... it's the\nyounger royalty they're after? You know,\nthose with the future of Astoltia."
+    "「アンルシア姫と　ラグアス王子……。\n　もしや……若き王族が　狙われたのか？\n　アストルティアの　未来を担う者が。": "Both Anlucia and Raguas... What if...it's the\nyoungest of royalty that they're after? They\ndo hold the future of Astoltia, after all."
   },
   "91734": {
     "<center>できれば　会いたくなかったぜ……<pc>。": "Honestly...I was hoping that I wouldn't have\nto see you."
@@ -174,13 +174,13 @@
     "<if_woman><center>できれば　会いたくなかったよ……お姉ちゃん。<else><center>できれば　会いたくなかったよ……お兄ちゃん。<endif>": "Honestly...I was hoping that I wouldn't have\nto see you."
   },
   "91737": {
-    "「………………あと　４人。": "Now, just four more......"
+    "「………………あと　４人。": "That just leaves four more..."
   },
   "91738": {
-    "「………………あと　４人。": "Now, just four more......"
+    "「………………あと　４人。": "That just leaves four more..."
   },
   "91739": {
-    "「………………あと　４人。": "Now, just four more......"
+    "「………………あと　４人。": "That just leaves four more..."
   },
   "91740": {
     "「<pc>……これは　災いの始まりです。": "This could spell the beginning of a\ndisaster..."
@@ -192,76 +192,76 @@
     "「記念すべき祭典の席で　客人たちを驚かせまいと \n　人の姿に変化したことが　アダとなりました。": "I changed into human form to avoid startling\nany of the guests."
   },
   "91743": {
-    "「……もう　お気づきでしょう？\n　私の本当の名は　ファルシオン……\n　あなたも　よくご存じの　ペガサスです。": "I'm sure you've already figured it out... my\nreal name is Falchion. The Pegasus you\nknow so well."
+    "「……もう　お気づきでしょう？\n　私の本当の名は　ファルシオン……\n　あなたも　よくご存じの　ペガサスです。": "I reckon you've already realized it, yes?\nMy true name is Falchion... The Pegasus\nyou already know quite well."
   },
   "91744": {
-    "「この姿の私では　本来のチカラを発揮できず\n　ペガサスに戻るための　唯一のカギは\n　アンルシアとともに　奪われました……。": "I'm unable to use my full power in this form,\nand Anlucia took with her the only way for\nme to change back..."
+    "「この姿の私では　本来のチカラを発揮できず\n　ペガサスに戻るための　唯一のカギは\n　アンルシアとともに　奪われました……。": "My power is limited in this form...and\nAnlucia is carrying the only means for me\nto change back."
   },
   "91745": {
-    "「私が　信頼の証として　彼女に\n　ペンダントを渡していたのを　覚えていますか？\n　……あれが　私の姿を変える宝具だったのです。": "You remember that pendant I gave to her?\nI'm unable to change my form without it..."
+    "「私が　信頼の証として　彼女に\n　ペンダントを渡していたのを　覚えていますか？\n　……あれが　私の姿を変える宝具だったのです。": "Do you recall that pendant I gave to her?\nWell, it's a special item...and without it,\nI'm stuck this way."
   },
   "91746": {
-    "「しかし　突如現われた　あの人物……\n　もしかして　あなたも見覚えがあるのでは……？": "That person who appeared at the ball... You\nknow who they are too, don't you...?"
+    "「しかし　突如現われた　あの人物……\n　もしかして　あなたも見覚えがあるのでは……？": "The one who appeared at the ball...\nYou remember them too, don't you?"
   },
   "91747": {
-    "「やはり　<kyodai>なのですね。": "I knew it. It was <kyodai>,\nwasn't it..."
+    "「やはり　<kyodai>なのですね。": "I knew it... So it really was\n<kyodai> after all."
   },
   "91748": {
-    "「私が　エテーネの村で　カメさまとして \n　あなたたち兄弟を　見守っていた頃の\n　面影のままでした……。": "It's just as when I was the Galapagod in the\nvillage, watching over you and your sibling..."
+    "「私が　エテーネの村で　カメさまとして \n　あなたたち兄弟を　見守っていた頃の\n　面影のままでした……。": "Your <kyodai_rel3>'s appearance...\nThey looked just the same as they did when I\nwatched over you two as the Galapagod."
   },
   "91749": {
-    "「あの子は　あなたのチカラで\n　遠い時代へ　飛ばされたはずでしたが……": "They were supposed to have been transported\ninto the distant past by your power, but..."
+    "「あの子は　あなたのチカラで\n　遠い時代へ　飛ばされたはずでしたが……": "Your power was supposed to have sent them\nfar into the past, but now..."
   },
   "91750": {
-    "「……いや　しかし　あの子もまた\n　エテーネの血を　引く者か。": "No... they too have the blood of Ethene in\ntheir veins."
+    "「……いや　しかし　あの子もまた\n　エテーネの血を　引く者か。": "But then again...they too carry the blood\nof Ethene in their veins."
   },
   "91751": {
-    "「取り込み中に　すまない……。 \n　<pc>に　火急の用件がある。": "I'm sorry for the interruption... but I must\nspeak to <pc> about an urgent\nmatter."
+    "「取り込み中に　すまない……。 \n　<pc>に　火急の用件がある。": "Please pardon my interruption...\nBut there is something urgent I must\ndiscuss with <pc>."
   },
   "91752": {
-    "「この船が　グランゼドーラ港に戻ったら\n　すぐ　ヴェリナード城まで来てほしいのだ。": "Please come to Verinard Castle as soon as the\nship returns to the harbor."
+    "「この船が　グランゼドーラ港に戻ったら\n　すぐ　ヴェリナード城まで来てほしいのだ。": "Once this ship returns to the harbor, I ask\nthat you come straight to Verinard Castle."
   },
   "91753": {
-    "「アンルシア姫たちが　さらわれた時 \n　あの賊は　あと　４人と言っていた……。\n　事件は　これで終わりではないぞ！": "When Anlucia and Raguas were captured, the\nkidnapper said \"just four more\"... they may\nstill be planning something!"
+    "「アンルシア姫たちが　さらわれた時 \n　あの賊は　あと　４人と言っていた……。\n　事件は　これで終わりではないぞ！": "\"That leaves just four more...\" That's what\nI heard the perpetrator say after they\nkidnapped both Anlucia and Raguas.\n<br>\nWe can't rest while they are still at large!"
   },
   "91754": {
-    "「そして　若き王族が　狙われたのならば\n　次に　さらわれる可能性があるのは……": "And if the young royalty really are being\ntargeted, then..."
+    "「そして　若き王族が　狙われたのならば\n　次に　さらわれる可能性があるのは……": "And if the youngest of royalty really are\nbeing targeted, then..."
   },
   "91755": {
-    "「……オーディス王子も\n　候補者のひとり……というわけですね。": "Prince Odis would also be one of those\ntargets..."
+    "「……オーディス王子も\n　候補者のひとり……というわけですね。": "...Prince Odis would also be a target."
   },
   "91756": {
-    "「<pc>　行くべきです。\n　もしかしたら　<kyodai>の足取りも\n　つかめるかもしれません。": "You should go, <pc>. You may\nfind more clues about <kyodai>."
+    "「<pc>　行くべきです。\n　もしかしたら　<kyodai>の足取りも\n　つかめるかもしれません。": "You should go, <pc>.\nYou may even find a lead on your\n<kyodai_rel3>'s whereabouts."
   },
   "91757": {
-    "「世界に　異変が起きようとしている　今\n　あなたに　希望を託しましょう。": "Great change is upon this world... and we\nentrust our hope to you."
+    "「世界に　異変が起きようとしている　今\n　あなたに　希望を託しましょう。": "As this world stands on the brink of great\nchange, I have faith that you will be the\none to see us through it."
   },
   "98741": {
-    "「こんなとこで昼寝なんて　のんきだな。\n　……しかも　まだ寝ぼけてるだろ？": "You're so carefree, taking a nap here...\nYou're still sleepy, aren't you...?"
+    "「こんなとこで昼寝なんて　のんきだな。\n　……しかも　まだ寝ぼけてるだろ？": "So carefree of you, taking a nap here...\nAnd let me guessーyou're still half asleep,\nright?"
   },
   "98742": {
-    "「こんなとこで昼寝なんて　のんきねぇ。\n　……しかも　まだ寝ぼけてるんじゃない？": "You're so carefree, taking a nap here...\nYou're still sleepy, aren't you...?"
+    "「こんなとこで昼寝なんて　のんきねぇ。\n　……しかも　まだ寝ぼけてるんじゃない？": "So carefree of you, taking a nap here...\nAnd let me guessーyou're still half asleep,\nright?"
   },
   "98743": {
-    "「こんなとこで昼寝なんて　のんきだね。\n　……しかも　まだ寝ぼけてるでしょ？": "You're so carefree, taking a nap here...\nYou're still sleepy, aren't you...?"
+    "「こんなとこで昼寝なんて　のんきだね。\n　……しかも　まだ寝ぼけてるでしょ？": "So carefree of you, taking a nap here...\nAnd let me guessーyou're still half asleep,\nright?"
   },
   "98744": {
-    "「じつの兄である　オレの\n　名前や姿も　忘れちまってたりして。": "Don't tell me you've forgotten the name and\nface of your own brother."
+    "「じつの兄である　オレの\n　名前や姿も　忘れちまってたりして。": "Don't tell me you've forgotten what your own\nbrother looks like. Do you even remember\nmy name?"
   },
   "98745": {
-    "「じつの姉である　あたしの\n　名前や姿も　忘れちゃってたり？": "Don't tell me you've forgotten the name and\nface of your own sister."
+    "「じつの姉である　あたしの\n　名前や姿も　忘れちゃってたり？": "Don't tell me you've forgotten what your own\nsister looks like. Do you even remember\nmy name?"
   },
   "98746": {
-    "「じつの妹である　私の\n　名前や姿も　忘れちゃってたりして。": "Don't tell me you've forgotten the name and\nface of your own little sister."
+    "「じつの妹である　私の\n　名前や姿も　忘れちゃってたりして。": "Don't tell me you've forgotten what your own\nsister looks like. Did you forget what my name\nwas, too?"
   },
   "98747": {
-    "「さあ　思いだしてみろよ……。": "Come on, try to remember..."
+    "「さあ　思いだしてみろよ……。": "Come on, I know you can remember..."
   },
   "98748": {
-    "「ほら　思いだしてみてよ……。": "Come on, try to remember..."
+    "「ほら　思いだしてみてよ……。": "Come on, I know you can remember..."
   },
   "98749": {
-    "「さあ　思いだしてみて……。": "Come on, try to remember..."
+    "「さあ　思いだしてみて……。": "Come on, I know you can remember..."
   },
   "98750": {
     "「よかった　ちゃんと覚えててくれたんだ！": "Oh, good! You remembered!"
